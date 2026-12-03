@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="aurora" aria-hidden="true"></div>
 <header class="top">
   <span class="brand">Neurotypical Social Game</span>
   <div class="tools">
@@ -22,34 +23,39 @@
 <main>
   <section id="home">
     <h1>The unwritten rules, translated.</h1>
-    <p class="lead">A social game for AuDHD brains. Pick what you would do, then see how it tends to go, and why.</p>
+    <p class="lead">A social game for AuDHD brains. Pick what you would do, then see what people usually expect, and why.</p>
     <div class="demo" aria-label="Example of a translation">
-      <p class="bubble them">We should hang out sometime!</p>
-      <p class="bubble means">Usually a friendly goodbye, not a plan.</p>
+      <p class="bubble them d1">We should hang out sometime!</p>
+      <p class="typing d2" aria-hidden="true"><i></i><i></i><i></i></p>
+      <p class="bubble means d3">Usually a friendly goodbye, not a plan.</p>
     </div>
-    <p class="note">No score, no timer, no wrong answers. Misunderstandings go both ways, so this is translation, not fixing. You never have to mask.</p>
+    <p class="note">Your score shows how often you picked the usual move. It is not a grade. Misunderstandings go both ways, and you never have to mask.</p>
     <button class="primary" id="start">Start playing</button>
   </section>
   <section id="play" hidden>
     <div class="meter" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100"><i id="fill"></i></div>
-    <p class="meta"><span id="cat"></span><span id="pos"></span></p>
+    <p class="meta"><span id="cat"></span><span class="right"><span id="pos"></span><span class="score" id="score" aria-live="polite"></span></span></p>
     <p class="bubble them" id="situation"></p>
     <div id="pick">
       <p class="hint">What would you do?</p>
       <div id="choices"></div>
     </div>
-    <div id="result" aria-live="polite" hidden>
-      <p class="bubble me" id="reply"></p>
-      <div class="row"><h3>What might happen</h3><p id="outcome"></p></div>
-      <div class="row"><h3>Why</h3><p id="decode"></p></div>
+    <div id="result" hidden>
+      <div class="you"><span id="chip" class="chip"></span><p class="bubble me" id="reply"></p></div>
+      <h3 class="sec">What each choice means</h3>
+      <div id="options"></div>
+      <div class="expect glass"><h3>The move people expect</h3><p class="exptext" id="exptext"></p><p id="why"></p></div>
       <div class="rule"><h3>The unwritten rule</h3><p id="rule"></p></div>
       <div class="row quiet"><h3>The other side</h3><p id="other"></p></div>
       <button class="primary" id="next">Next</button>
     </div>
   </section>
   <section id="end" hidden>
-    <h2>That is all for now.</h2>
-    <p class="lead">You cannot get these wrong. Social rules are guesses people make about each other, and you just practiced reading a few.</p>
+    <div id="ring" class="ring"></div>
+    <h2 id="endtitle"></h2>
+    <p class="lead" id="endtext"></p>
+    <div id="recap" class="recap glass"></div>
+    <p class="note">Matching is not the goal. It only shows what many people expect. Your way is valid too.</p>
     <button class="primary" id="again">Play again</button>
   </section>
 </main>
