@@ -1,6 +1,6 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var S = [], i = 0, hits = 0, log = [], root = document.documentElement;
+  var ALL = [], S = [], topic = "All", ROUND = 10, i = 0, hits = 0, log = [], root = document.documentElement;
   var FIT = {
     expected: { cls: "match", chip: "✓ Matches the usual script", tag: "Expected" },
     fine: { cls: "fine", chip: "≈ Works fine too", tag: "Works too" },
@@ -16,7 +16,11 @@
     ["home", "play", "end"].forEach(function (s) { $(s).hidden = s !== id; });
     window.scrollTo(0, 0);
   }
-  function start() { i = 0; hits = 0; log = []; show("play"); render(); }
+  function start() {
+    var pool = ALL.filter(function (s) { return topic === "All" || s.category === topic; });
+    S = pool.slice().sort(function () { return Math.random() - 0.5; }).slice(0, ROUND);
+    i = 0; hits = 0; log = []; show("play"); render();
+  }
   function render() {
     var s = S[i];
     $("cat").textContent = s.category;
@@ -59,6 +63,8 @@
     $("exptext").textContent = exp.text;
     $("why").textContent = s.expected_why;
     $("rule").textContent = s.unwritten_rule;
+    $("try").textContent = s.try || "";
+    $("tryit").hidden = !s.try;
     $("other").textContent = s.other_side;
     $("fill").style.width = ((i + 1) / S.length * 100) + "%";
     $("next").textContent = i + 1 < S.length ? "Next" : "See my result";
@@ -80,12 +86,26 @@
     });
     show("end");
   }
+  function topics() {
+    var names = ["All"], box = $("topics");
+    ALL.forEach(function (s) { if (names.indexOf(s.category) < 0) names.push(s.category); });
+    box.innerHTML = "";
+    names.forEach(function (n) {
+      var b = el("button", n === topic ? "on" : "", n === "All" ? "Mixed" : n);
+      b.onclick = function () {
+        topic = n;
+        Array.prototype.forEach.call(box.children, function (x) { x.className = ""; });
+        b.className = "on";
+      };
+      box.appendChild(b);
+    });
+  }
   function save(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 
   $("start").onclick = start;
   $("next").onclick = function () { if (++i < S.length) { render(); window.scrollTo(0, 0); } else finish(); };
-  $("again").onclick = function () { S.sort(function () { return Math.random() - 0.5; }); start(); };
+  $("again").onclick = start;
 
   var size = parseInt(load("size") || "19", 10);
   function setSize(n) { size = Math.max(16, Math.min(26, n)); root.style.setProperty("--size", size + "px"); save("size", size); }
@@ -99,6 +119,6 @@
   label();
   $("theme").onclick = function () { root.dataset.theme = isDark() ? "light" : "dark"; save("theme", root.dataset.theme); label(); };
 
-  fetch("data/scenarios.json").then(function (r) { return r.json(); }).then(function (d) { S = d; })
+  fetch("data/scenarios.json").then(function (r) { return r.json(); }).then(function (d) { ALL = d; topics(); })
     .catch(function () { $("start").disabled = true; $("start").textContent = "Could not load scenarios"; });
 })();
