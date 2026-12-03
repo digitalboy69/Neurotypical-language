@@ -8,29 +8,32 @@
   }
   function render() {
     var s = S[i];
-    $("count").textContent = s.category + " · " + (i + 1) + " of " + S.length;
+    $("cat").textContent = s.category;
+    $("pos").textContent = (i + 1) + " of " + S.length;
+    $("fill").style.width = (i / S.length * 100) + "%";
     $("situation").textContent = s.situation;
+    $("pick").hidden = false;
     $("result").hidden = true;
     $("choices").innerHTML = "";
     s.choices.forEach(function (c) {
       var b = document.createElement("button");
       b.textContent = c.text;
-      b.setAttribute("aria-pressed", "false");
-      b.onclick = function () { pick(c, b); };
+      b.onclick = function () { pick(c); };
       $("choices").appendChild(b);
     });
   }
-  function pick(c, btn) {
+  function pick(c) {
     var s = S[i];
-    Array.prototype.forEach.call($("choices").children, function (b) { b.disabled = true; });
-    btn.setAttribute("aria-pressed", "true");
+    $("pick").hidden = true;
+    $("reply").textContent = c.text;
     $("outcome").textContent = c.outcome;
     $("decode").textContent = c.decode;
     $("rule").textContent = s.unwritten_rule;
     $("other").textContent = s.other_side;
-    $("result").hidden = false;
+    $("fill").style.width = ((i + 1) / S.length * 100) + "%";
     $("next").textContent = i + 1 < S.length ? "Next" : "Finish";
-    $("result").scrollIntoView({ block: "nearest" });
+    $("result").hidden = false;
+    $("reply").scrollIntoView({ block: "center" });
   }
   function save(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -44,11 +47,12 @@
   setSize(size);
   $("bigger").onclick = function () { setSize(size + 2); };
   $("smaller").onclick = function () { setSize(size - 2); };
+
+  function isDark() { return root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { $("theme").textContent = isDark() ? "Light" : "Dark"; }
   var t = load("theme"); if (t) root.dataset.theme = t;
-  $("theme").onclick = function () {
-    var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark"; save("theme", root.dataset.theme);
-  };
+  label();
+  $("theme").onclick = function () { root.dataset.theme = isDark() ? "light" : "dark"; save("theme", root.dataset.theme); label(); };
 
   fetch("data/scenarios.json").then(function (r) { return r.json(); }).then(function (d) { S = d; })
     .catch(function () { $("start").disabled = true; $("start").textContent = "Could not load scenarios"; });
