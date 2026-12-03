@@ -1,58 +1,226 @@
 [
-{"id":"hangout","category":"Friends","situation":"A coworker says: “We should hang out sometime!”",
-"choices":[
-{"text":"Ask “Great! When are you free?”","outcome":"They might be a little surprised, then pick a day or laugh and say “soon!”","decode":"Taking it literally is not wrong. Some people mean it, and a specific offer is a kind way to find out."},
-{"text":"Say “Yeah, definitely!” and wait","outcome":"Nothing may happen, and that is normal.","decode":"For many people this line is a warm goodbye, not a plan. Waiting is the usual script."},
-{"text":"Ask “Do you mean that, or is it a nice thing to say?”","outcome":"Direct, a bit unusual. Some people will like the honesty.","decode":"Honest, but it can feel like being put on the spot. A softer version is “I’d like that, want to pick a day?”"}],
-"unwritten_rule":"“We should…” is often a friendly closer, not an invitation.",
-"other_side":"They may not realize you take invitations at face value. They weren’t trying to trick you."},
-{"id":"howareyou","category":"Small talk","situation":"Someone walks past and says: “Hey, how are you?”",
-"choices":[
-{"text":"Answer honestly: “Tired, my head is loud today.”","outcome":"They may pause, then respond kindly or feel caught off guard.","decode":"Honesty is good with people who ask for it. Here the question is usually a hello."},
-{"text":"Say “Good, you?”","outcome":"They say “Good!” and you both keep walking.","decode":"This is the script. It is a greeting wearing a question’s clothes."},
-{"text":"Say “Hey!” and smile","outcome":"Totally fine. Many people do this.","decode":"A hello back is enough. You don’t owe a report."}],
-"unwritten_rule":"“How are you?” in passing means “I see you.”",
-"other_side":"If you answer in detail, they are not offended. They just didn’t expect a long answer in the hallway."},
-{"id":"kmsg","category":"Texting","situation":"You send a long, excited message. Your friend replies: “k.”",
-"choices":[
-{"text":"Assume they’re angry and apologize","outcome":"They may be confused, they were just busy.","decode":"Short replies often mean busy or tired. Anger is only one possibility."},
-{"text":"Ask “All good? No pressure to answer now.”","outcome":"Most likely they say “yeah, just busy!”","decode":"A low-pressure check-in names the worry without blaming them."},
-{"text":"Wait and see","outcome":"They usually reply properly later.","decode":"One short message is not a verdict on you."}],
-"unwritten_rule":"Short text length is not a measure of how someone feels.",
-"other_side":"They may not realize that the dot reads as cold. Tone is hard in text for everyone."},
-{"id":"cancel","category":"Friends","situation":"Your friend texts at 5pm: “So sorry, can’t make it tonight.”",
-"choices":[
-{"text":"Reply “Ok.” and feel awful","outcome":"They think it’s fine, and you carry the hurt alone.","decode":"Feeling crushed is real, especially with rejection sensitivity. It doesn’t mean they dislike you."},
-{"text":"Say “Bummer! Want to reschedule?”","outcome":"They usually pick a new day quickly.","decode":"Asking to reschedule tells them you still want to see them."},
-{"text":"Say “I was looking forward to it, it stings a bit.”","outcome":"A close friend will usually respond warmly.","decode":"Fine with someone safe. With casual friends it can feel heavy."}],
-"unwritten_rule":"Cancelling is about their schedule far more often than about you.",
-"other_side":"They may not know how much the plan mattered to you. Telling them helps."},
-{"id":"interrupt","category":"Work","situation":"In a meeting you have the perfect idea, but someone is still talking.",
-"choices":[
-{"text":"Jump in right away","outcome":"The speaker may feel cut off, even if your idea is good.","decode":"Fast thinkers do this because they’re afraid of losing the thought. It reads as rude to many people."},
-{"text":"Write the idea down and wait for a pause","outcome":"You keep the thought and the speaker finishes.","decode":"A note stops the worry of forgetting. That is the whole trick."},
-{"text":"Raise a hand or nod to signal you want a turn","outcome":"Often someone says “Go ahead”.","decode":"A small signal tells the group you’re waiting, not ignoring."}],
-"unwritten_rule":"Pauses are the doors. Waiting for one is a kind of respect.",
-"other_side":"Most people don’t think you’re rude on purpose. They just notice the timing."},
-{"id":"silence","category":"Dating","situation":"After a good date they text: “Had a great time, we should do this again!” Then two days of silence.",
-"choices":[
-{"text":"Send three follow-up messages","outcome":"It can feel like pressure.","decode":"Anxiety asks for certainty. Several messages in a row tend to push people away."},
-{"text":"Send one friendly message: “Free Saturday?”","outcome":"If they’re interested, they’ll answer.","decode":"A clear, single ask is respectful and easy to answer."},
-{"text":"Wait and do something you enjoy","outcome":"You feel calmer, and may hear from them.","decode":"Waiting is hard with a busy brain. A distraction plan helps."}],
-"unwritten_rule":"One clear message is better than many. Silence usually isn’t a rule you broke.",
-"other_side":"They may be busy or shy. Gaps don’t always have a hidden meaning."},
-{"id":"loud","category":"Sensory","situation":"Friends invite you to a very loud restaurant. Your head is already full.",
-"choices":[
-{"text":"Go and push through it","outcome":"You may be wiped out for a day.","decode":"Masking through sensory overload costs real energy. You can choose to do it, but it is a cost."},
-{"text":"Say “That’s too loud for me. Can we do a quieter place?”","outcome":"Most friends are happy to switch.","decode":"Naming a sensory need plainly is a normal request, not a flaw."},
-{"text":"Skip it and suggest a different day","outcome":"They’ll usually understand.","decode":"Declining plus a new offer shows you still care."}],
-"unwritten_rule":"Needs are allowed. A kind “no, but how about this” is common.",
-"other_side":"Friends often can’t tell what is hard for you. Most are glad to be told."},
-{"id":"feedback","category":"Work","situation":"Your manager says: “Got a minute? I’d like to give you some quick feedback.”",
-"choices":[
-{"text":"Panic that you’re in trouble","outcome":"You spend the day dreading it.","decode":"This phrase makes many people jump to the worst. Often it’s small tweaks or praise."},
-{"text":"Ask “Is this good, bad, or mixed?”","outcome":"They’ll likely say “mixed, mostly good” and relax you.","decode":"Asking for the shape of the news reduces the guessing. It is a fair question."},
-{"text":"Take notes and ask for examples","outcome":"They see you as engaged and serious.","decode":"Concrete examples turn vague feedback into something you can use."}],
-"unwritten_rule":"“Quick feedback” is a normal check-in, not an alarm.",
-"other_side":"They may not realize the wording sounds scary. You can tell them you prefer clear details up front."}
+ {
+  "id": "hangout",
+  "category": "Friends",
+  "situation": "A coworker says: “We should hang out sometime!”",
+  "choices": [
+   {
+    "text": "Ask “Great! When are you free?”",
+    "outcome": "They might be a little surprised, then pick a day or laugh and say “soon!”",
+    "decode": "Taking it literally is not wrong. Some people mean it, and a specific offer is a kind way to find out.",
+    "fit": "fine"
+   },
+   {
+    "text": "Say “Yeah, definitely!” and wait",
+    "outcome": "Nothing may happen, and that is normal.",
+    "decode": "For many people this line is a warm goodbye, not a plan. Waiting is the usual script.",
+    "fit": "expected"
+   },
+   {
+    "text": "Ask “Do you mean that, or is it a nice thing to say?”",
+    "outcome": "Direct, a bit unusual. Some people will like the honesty.",
+    "decode": "Honest, but it can feel like being put on the spot. A softer version is “I’d like that, want to pick a day?”",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "“We should…” is often a friendly closer, not an invitation.",
+  "other_side": "They may not realize you take invitations at face value. They weren’t trying to trick you.",
+  "expected_why": "Most people use “we should” to end a chat warmly. A warm reply and moving on matches what they expect, and nobody has to say no."
+ },
+ {
+  "id": "howareyou",
+  "category": "Small talk",
+  "situation": "Someone walks past and says: “Hey, how are you?”",
+  "choices": [
+   {
+    "text": "Answer honestly: “Tired, my head is loud today.”",
+    "outcome": "They may pause, then respond kindly or feel caught off guard.",
+    "decode": "Honesty is good with people who ask for it. Here the question is usually a hello.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “Good, you?”",
+    "outcome": "They say “Good!” and you both keep walking.",
+    "decode": "This is the script. It is a greeting wearing a question’s clothes.",
+    "fit": "expected"
+   },
+   {
+    "text": "Say “Hey!” and smile",
+    "outcome": "Totally fine. Many people do this.",
+    "decode": "A hello back is enough. You don’t owe a report.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "“How are you?” in passing means “I see you.”",
+  "other_side": "If you answer in detail, they are not offended. They just didn’t expect a long answer in the hallway.",
+  "expected_why": "The question is a greeting. A short matching reply tells them “I see you too” in one second."
+ },
+ {
+  "id": "kmsg",
+  "category": "Texting",
+  "situation": "You send a long, excited message. Your friend replies: “k.”",
+  "choices": [
+   {
+    "text": "Assume they’re angry and apologize",
+    "outcome": "They may be confused, they were just busy.",
+    "decode": "Short replies often mean busy or tired. Anger is only one possibility.",
+    "fit": "risky"
+   },
+   {
+    "text": "Ask “All good? No pressure to answer now.”",
+    "outcome": "Most likely they say “yeah, just busy!”",
+    "decode": "A low-pressure check-in names the worry without blaming them.",
+    "fit": "fine"
+   },
+   {
+    "text": "Wait and see",
+    "outcome": "They usually reply properly later.",
+    "decode": "One short message is not a verdict on you.",
+    "fit": "expected"
+   }
+  ],
+  "unwritten_rule": "Short text length is not a measure of how someone feels.",
+  "other_side": "They may not realize that the dot reads as cold. Tone is hard in text for everyone.",
+  "expected_why": "Most people don’t read much into one short reply. Waiting keeps things easy and gives them room to answer when they can."
+ },
+ {
+  "id": "cancel",
+  "category": "Friends",
+  "situation": "Your friend texts at 5pm: “So sorry, can’t make it tonight.”",
+  "choices": [
+   {
+    "text": "Reply “Ok.” and feel awful",
+    "outcome": "They think it’s fine, and you carry the hurt alone.",
+    "decode": "Feeling crushed is real, especially with rejection sensitivity. It doesn’t mean they dislike you.",
+    "fit": "fine"
+   },
+   {
+    "text": "Say “Bummer! Want to reschedule?”",
+    "outcome": "They usually pick a new day quickly.",
+    "decode": "Asking to reschedule tells them you still want to see them.",
+    "fit": "expected"
+   },
+   {
+    "text": "Say “I was looking forward to it, it stings a bit.”",
+    "outcome": "A close friend will usually respond warmly.",
+    "decode": "Fine with someone safe. With casual friends it can feel heavy.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Cancelling is about their schedule far more often than about you.",
+  "other_side": "They may not know how much the plan mattered to you. Telling them helps.",
+  "expected_why": "A friendly reschedule shows the plan still matters, without making them feel guilty."
+ },
+ {
+  "id": "interrupt",
+  "category": "Work",
+  "situation": "In a meeting you have the perfect idea, but someone is still talking.",
+  "choices": [
+   {
+    "text": "Jump in right away",
+    "outcome": "The speaker may feel cut off, even if your idea is good.",
+    "decode": "Fast thinkers do this because they’re afraid of losing the thought. It reads as rude to many people.",
+    "fit": "risky"
+   },
+   {
+    "text": "Write the idea down and wait for a pause",
+    "outcome": "You keep the thought and the speaker finishes.",
+    "decode": "A note stops the worry of forgetting. That is the whole trick.",
+    "fit": "expected"
+   },
+   {
+    "text": "Raise a hand or nod to signal you want a turn",
+    "outcome": "Often someone says “Go ahead”.",
+    "decode": "A small signal tells the group you’re waiting, not ignoring.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Pauses are the doors. Waiting for one is a kind of respect.",
+  "other_side": "Most people don’t think you’re rude on purpose. They just notice the timing.",
+  "expected_why": "People expect turns. Holding the thought and waiting for a pause lets the speaker finish and lets your idea land."
+ },
+ {
+  "id": "silence",
+  "category": "Dating",
+  "situation": "After a good date they text: “Had a great time, we should do this again!” Then two days of silence.",
+  "choices": [
+   {
+    "text": "Send three follow-up messages",
+    "outcome": "It can feel like pressure.",
+    "decode": "Anxiety asks for certainty. Several messages in a row tend to push people away.",
+    "fit": "risky"
+   },
+   {
+    "text": "Send one friendly message: “Free Saturday?”",
+    "outcome": "If they’re interested, they’ll answer.",
+    "decode": "A clear, single ask is respectful and easy to answer.",
+    "fit": "expected"
+   },
+   {
+    "text": "Wait and do something you enjoy",
+    "outcome": "You feel calmer, and may hear from them.",
+    "decode": "Waiting is hard with a busy brain. A distraction plan helps.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "One clear message is better than many. Silence usually isn’t a rule you broke.",
+  "other_side": "They may be busy or shy. Gaps don’t always have a hidden meaning.",
+  "expected_why": "One clear message is easy to answer. People usually expect space, then a single friendly ask."
+ },
+ {
+  "id": "loud",
+  "category": "Sensory",
+  "situation": "Friends invite you to a very loud restaurant. Your head is already full.",
+  "choices": [
+   {
+    "text": "Go and push through it",
+    "outcome": "You may be wiped out for a day.",
+    "decode": "Masking through sensory overload costs real energy. You can choose to do it, but it is a cost.",
+    "fit": "fine"
+   },
+   {
+    "text": "Say “That’s too loud for me. Can we do a quieter place?”",
+    "outcome": "Most friends are happy to switch.",
+    "decode": "Naming a sensory need plainly is a normal request, not a flaw.",
+    "fit": "expected"
+   },
+   {
+    "text": "Skip it and suggest a different day",
+    "outcome": "They’ll usually understand.",
+    "decode": "Declining plus a new offer shows you still care.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Needs are allowed. A kind “no, but how about this” is common.",
+  "other_side": "Friends often can’t tell what is hard for you. Most are glad to be told.",
+  "expected_why": "Friends expect you to say what you need, and asking for a quieter place is a normal request."
+ },
+ {
+  "id": "feedback",
+  "category": "Work",
+  "situation": "Your manager says: “Got a minute? I’d like to give you some quick feedback.”",
+  "choices": [
+   {
+    "text": "Panic that you’re in trouble",
+    "outcome": "You spend the day dreading it.",
+    "decode": "This phrase makes many people jump to the worst. Often it’s small tweaks or praise.",
+    "fit": "risky"
+   },
+   {
+    "text": "Ask “Is this good, bad, or mixed?”",
+    "outcome": "They’ll likely say “mixed, mostly good” and relax you.",
+    "decode": "Asking for the shape of the news reduces the guessing. It is a fair question.",
+    "fit": "fine"
+   },
+   {
+    "text": "Take notes and ask for examples",
+    "outcome": "They see you as engaged and serious.",
+    "decode": "Concrete examples turn vague feedback into something you can use.",
+    "fit": "expected"
+   }
+  ],
+  "unwritten_rule": "“Quick feedback” is a normal check-in, not an alarm.",
+  "other_side": "They may not realize the wording sounds scary. You can tell them you prefer clear details up front.",
+  "expected_why": "Managers expect engagement. Notes and examples show you take it seriously and make the feedback usable."
+ }
 ]
