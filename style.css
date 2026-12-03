@@ -66,6 +66,12 @@ button.primary:active,#choices button:active{transform:scale(.97)}
 .recap div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 .recap div:last-child{border-bottom:0}
 .recap .chip{margin:0;font-size:.78rem;padding:2px 10px}
+.label{color:var(--mute);margin:18px 0 6px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.topics button{background:var(--glass);color:var(--ink);border:1.5px solid var(--line);border-radius:999px;min-height:44px;padding:0 16px;font:inherit;font-size:.9rem;cursor:pointer}
+.topics button.on{background:var(--sea);color:var(--on-sea);border-color:var(--sea);font-weight:700}
+.tryit{padding:16px 18px;margin:20px 0;border-left:6px solid var(--sea)}
+.tryit p{margin:0}
 footer{color:var(--mute);font-size:.8rem;padding-top:34px;padding-bottom:34px}
 :focus-visible{outline:3px solid var(--sea);outline-offset:3px}
 @media (prefers-reduced-motion:no-preference){
