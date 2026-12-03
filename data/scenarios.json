@@ -25,11 +25,12 @@
   ],
   "unwritten_rule": "“We should…” is often a friendly closer, not an invitation.",
   "other_side": "They may not realize you take invitations at face value. They weren’t trying to trick you.",
-  "expected_why": "Most people use “we should” to end a chat warmly. A warm reply and moving on matches what they expect, and nobody has to say no."
+  "expected_why": "Most people use “we should” to end a chat warmly. A warm reply and moving on matches what they expect, and nobody has to say no.",
+  "try": "“Sounds fun! Want to pick a day?” if you mean it."
  },
  {
   "id": "howareyou",
-  "category": "Small talk",
+  "category": "Conversation",
   "situation": "Someone walks past and says: “Hey, how are you?”",
   "choices": [
    {
@@ -53,11 +54,12 @@
   ],
   "unwritten_rule": "“How are you?” in passing means “I see you.”",
   "other_side": "If you answer in detail, they are not offended. They just didn’t expect a long answer in the hallway.",
-  "expected_why": "The question is a greeting. A short matching reply tells them “I see you too” in one second."
+  "expected_why": "The question is a greeting. A short matching reply tells them “I see you too” in one second.",
+  "try": "“Good, thanks! You?”"
  },
  {
   "id": "kmsg",
-  "category": "Texting",
+  "category": "Online",
   "situation": "You send a long, excited message. Your friend replies: “k.”",
   "choices": [
    {
@@ -81,7 +83,8 @@
   ],
   "unwritten_rule": "Short text length is not a measure of how someone feels.",
   "other_side": "They may not realize that the dot reads as cold. Tone is hard in text for everyone.",
-  "expected_why": "Most people don’t read much into one short reply. Waiting keeps things easy and gives them room to answer when they can."
+  "expected_why": "Most people don’t read much into one short reply. Waiting keeps things easy and gives them room to answer when they can.",
+  "try": "send one calm check-in later, not many messages."
  },
  {
   "id": "cancel",
@@ -109,11 +112,12 @@
   ],
   "unwritten_rule": "Cancelling is about their schedule far more often than about you.",
   "other_side": "They may not know how much the plan mattered to you. Telling them helps.",
-  "expected_why": "A friendly reschedule shows the plan still matters, without making them feel guilty."
+  "expected_why": "A friendly reschedule shows the plan still matters, without making them feel guilty.",
+  "try": "“No worries! Want to reschedule?”"
  },
  {
   "id": "interrupt",
-  "category": "Work",
+  "category": "Work & school",
   "situation": "In a meeting you have the perfect idea, but someone is still talking.",
   "choices": [
    {
@@ -137,7 +141,8 @@
   ],
   "unwritten_rule": "Pauses are the doors. Waiting for one is a kind of respect.",
   "other_side": "Most people don’t think you’re rude on purpose. They just notice the timing.",
-  "expected_why": "People expect turns. Holding the thought and waiting for a pause lets the speaker finish and lets your idea land."
+  "expected_why": "People expect turns. Holding the thought and waiting for a pause lets the speaker finish and lets your idea land.",
+  "try": "keep a notes app open in meetings to park ideas."
  },
  {
   "id": "silence",
@@ -165,11 +170,12 @@
   ],
   "unwritten_rule": "One clear message is better than many. Silence usually isn’t a rule you broke.",
   "other_side": "They may be busy or shy. Gaps don’t always have a hidden meaning.",
-  "expected_why": "One clear message is easy to answer. People usually expect space, then a single friendly ask."
+  "expected_why": "One clear message is easy to answer. People usually expect space, then a single friendly ask.",
+  "try": "one clear message, then do something you enjoy."
  },
  {
   "id": "loud",
-  "category": "Sensory",
+  "category": "Your needs",
   "situation": "Friends invite you to a very loud restaurant. Your head is already full.",
   "choices": [
    {
@@ -193,11 +199,12 @@
   ],
   "unwritten_rule": "Needs are allowed. A kind “no, but how about this” is common.",
   "other_side": "Friends often can’t tell what is hard for you. Most are glad to be told.",
-  "expected_why": "Friends expect you to say what you need, and asking for a quieter place is a normal request."
+  "expected_why": "Friends expect you to say what you need, and asking for a quieter place is a normal request.",
+  "try": "“That’s loud for me. Can we pick somewhere quieter?”"
  },
  {
   "id": "feedback",
-  "category": "Work",
+  "category": "Work & school",
   "situation": "Your manager says: “Got a minute? I’d like to give you some quick feedback.”",
   "choices": [
    {
@@ -221,6 +228,1457 @@
   ],
   "unwritten_rule": "“Quick feedback” is a normal check-in, not an alarm.",
   "other_side": "They may not realize the wording sounds scary. You can tell them you prefer clear details up front.",
-  "expected_why": "Managers expect engagement. Notes and examples show you take it seriously and make the feedback usable."
+  "expected_why": "Managers expect engagement. Notes and examples show you take it seriously and make the feedback usable.",
+  "try": "“Is it good, bad or mixed?”"
+ },
+ {
+  "id": "x01",
+  "category": "Conversation",
+  "situation": "You walk up to a group of people who are already chatting.",
+  "choices": [
+   {
+    "text": "Stand nearby, listen, then add a comment on their topic",
+    "outcome": "They usually shift slightly and make room.",
+    "decode": "Matching the current topic first shows you are joining, not interrupting.",
+    "fit": "expected"
+   },
+   {
+    "text": "Wait until someone invites you in",
+    "outcome": "You may wait a long time.",
+    "decode": "It works, but groups often don’t notice who wants in.",
+    "fit": "fine"
+   },
+   {
+    "text": "Start loudly on a different topic you love",
+    "outcome": "The group may pause awkwardly.",
+    "decode": "A new topic can land well later, after you have joined in.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Listen first, then add something connected to what they are saying.",
+  "other_side": "They can’t see that you want to join unless you show it.",
+  "expected_why": "Groups expect newcomers to fit the current thread before steering it.",
+  "try": "“Mind if I join? What are you talking about?”"
+ },
+ {
+  "id": "x02",
+  "category": "Conversation",
+  "situation": "You have talked for a while and you want to leave.",
+  "choices": [
+   {
+    "text": "Walk away mid-sentence",
+    "outcome": "They may feel dropped, even if you meant no harm.",
+    "decode": "Leaving without a signal reads as rude, though it is often just stuck timing.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “I’m going to grab a drink. Great talking to you!”",
+    "outcome": "They smile and say bye.",
+    "decode": "A short reason plus a warm line is the standard polite exit.",
+    "fit": "expected"
+   },
+   {
+    "text": "Wait for them to stop talking",
+    "outcome": "It may never happen.",
+    "decode": "Many people also wait, so conversations drag on.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Exits have two parts: a reason, then a friendly goodbye.",
+  "other_side": "They are usually glad to be told. Silence is what confuses them.",
+  "expected_why": "People expect a clear, kind signal that the chat is ending.",
+  "try": "“I need to head out. Good talking, see you soon!”"
+ },
+ {
+  "id": "x03",
+  "category": "Conversation",
+  "situation": "A friend tells you their dog died.",
+  "choices": [
+   {
+    "text": "Give advice: “You should get a new one soon”",
+    "outcome": "They may feel unheard.",
+    "decode": "Fixing is a natural urge, but grief first wants to be seen.",
+    "fit": "fine"
+   },
+   {
+    "text": "Say “I’m so sorry. That sounds really hard.”",
+    "outcome": "They usually relax and say thanks.",
+    "decode": "Naming their feeling helps more than solving it.",
+    "fit": "expected"
+   },
+   {
+    "text": "Tell a story about your own pet",
+    "outcome": "The focus moves to you.",
+    "decode": "Sharing can comfort later, but first stay on their story.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "When someone is sad, acknowledge first. Fix only if they ask.",
+  "other_side": "They aren’t asking for answers. They want company in the feeling.",
+  "expected_why": "People expect empathy before advice.",
+  "try": "“I’m sorry. Do you want to talk, or want company?”"
+ },
+ {
+  "id": "x04",
+  "category": "Conversation",
+  "situation": "Someone says: “I love your jacket!”",
+  "choices": [
+   {
+    "text": "Say “It’s old, it’s nothing”",
+    "outcome": "They may feel their kindness was brushed off.",
+    "decode": "Downplaying can read as rejecting the compliment.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “Thank you!” and smile",
+    "outcome": "They smile back.",
+    "decode": "A simple thanks completes the exchange.",
+    "fit": "expected"
+   },
+   {
+    "text": "Say “Thanks, I like yours too”",
+    "outcome": "Friendly, and it returns the kindness.",
+    "decode": "Returning a compliment is fine, just keep it real.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Receive a compliment with a simple “thank you”.",
+  "other_side": "They gave you a small gift. Arguing with it feels like handing it back.",
+  "expected_why": "People expect gratitude, not debate.",
+  "try": "“Thank you, that made my day.”"
+ },
+ {
+  "id": "x05",
+  "category": "Conversation",
+  "situation": "In an elevator, a stranger says: “Crazy weather today.”",
+  "choices": [
+   {
+    "text": "Explain the weather system in detail",
+    "outcome": "They may nod politely and look away.",
+    "decode": "Small talk is about connecting, not facts.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “Ha, right? Hope it clears up.”",
+    "outcome": "They smile and the ride ends warmly.",
+    "decode": "A short agreeing reply keeps small talk light.",
+    "fit": "expected"
+   },
+   {
+    "text": "Smile and nod",
+    "outcome": "Perfectly fine.",
+    "decode": "Not every moment needs words.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Small talk is a warm hello wearing a topic.",
+  "other_side": "They don’t want a debate. They wanted a nice moment.",
+  "expected_why": "People expect a short reply that matches the mood.",
+  "try": "“Right? Hope it clears up soon.”"
+ },
+ {
+  "id": "x06",
+  "category": "Conversation",
+  "situation": "You drop your tray. A friend smiles and says: “Smooth.”",
+  "choices": [
+   {
+    "text": "Reply seriously: “It was an accident”",
+    "outcome": "They may laugh, or feel you missed the joke.",
+    "decode": "Tone and the smile signal teasing, not criticism.",
+    "fit": "fine"
+   },
+   {
+    "text": "Laugh and say “I know, right?”",
+    "outcome": "They laugh with you.",
+    "decode": "Joining the joke shows you got the tone.",
+    "fit": "expected"
+   },
+   {
+    "text": "Feel hurt and walk off",
+    "outcome": "They may be confused and sorry.",
+    "decode": "If unsure, asking is better than leaving.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Check the face and tone. A smile usually means a joke.",
+  "other_side": "They meant it as friendly teasing.",
+  "expected_why": "Friends expect you to join in when the tone is playful.",
+  "try": "if unsure, ask in a light voice: “Wait, was that a joke?”"
+ },
+ {
+  "id": "x07",
+  "category": "Conversation",
+  "situation": "Someone you just met asks: “How much do you earn?”",
+  "choices": [
+   {
+    "text": "Tell them the exact number",
+    "outcome": "They might feel awkward too.",
+    "decode": "Money is a private topic with new people.",
+    "fit": "risky"
+   },
+   {
+    "text": "Smile and say “I’d rather keep that private”",
+    "outcome": "They usually say “fair enough”.",
+    "decode": "A calm, kind no keeps the mood easy.",
+    "fit": "expected"
+   },
+   {
+    "text": "Ask them the same question back",
+    "outcome": "It can turn into a standoff.",
+    "decode": "Mirroring is fine with friends, riskier with strangers.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "You may politely decline a personal question.",
+  "other_side": "They may not realize the question was too personal.",
+  "expected_why": "People expect that you can say no without drama.",
+  "try": "“That’s private. How about you, what do you do?”"
+ },
+ {
+  "id": "x08",
+  "category": "Conversation",
+  "situation": "You have been telling someone about trains for ten minutes. Their replies get shorter.",
+  "choices": [
+   {
+    "text": "Keep going. You’re on a roll",
+    "outcome": "They may drift away or pretend to listen.",
+    "decode": "Short replies and glancing away are signs to check in.",
+    "fit": "risky"
+   },
+   {
+    "text": "Ask “Want to hear more, or should I switch topics?”",
+    "outcome": "They pick one, and the chat becomes two-way.",
+    "decode": "A check-in turns a monologue into a conversation.",
+    "fit": "expected"
+   },
+   {
+    "text": "Stop and say nothing",
+    "outcome": "Silence can feel heavy.",
+    "decode": "You can stop, but a question softens it.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Passion is lovely. Check in every minute or two.",
+  "other_side": "They may like you and still be tired of the topic.",
+  "expected_why": "People expect conversation to be shared.",
+  "try": "“I could go on all day about this. What are you into?”"
+ },
+ {
+  "id": "x09",
+  "category": "Work & school",
+  "situation": "Your boss says: “Just make it better.”",
+  "choices": [
+   {
+    "text": "Guess what they want and hope",
+    "outcome": "You may redo it twice.",
+    "decode": "Vague asks hide expectations. Guessing costs time.",
+    "fit": "risky"
+   },
+   {
+    "text": "Ask “Better how: shorter, clearer, or more detail?”",
+    "outcome": "They usually clarify right away.",
+    "decode": "Specific options make it easy for them to answer.",
+    "fit": "expected"
+   },
+   {
+    "text": "Ask in a long email later",
+    "outcome": "It works, but it delays you.",
+    "decode": "A quick question in the moment is usually faster.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Ask for the shape of the answer, not just “what do you mean?”",
+  "other_side": "They thought it was clear. Your question helps them.",
+  "expected_why": "Bosses expect questions when instructions are vague.",
+  "try": "“To check I’ve got it: do you want X or Y?”"
+ },
+ {
+  "id": "x10",
+  "category": "Work & school",
+  "situation": "A coworker says your report has mistakes.",
+  "choices": [
+   {
+    "text": "Defend each point",
+    "outcome": "The talk turns into a fight.",
+    "decode": "Explaining can sound like excuses in the moment.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “Thanks, can you show me where?”",
+    "outcome": "They point out the errors and move on.",
+    "decode": "Asking for examples shows you want to improve.",
+    "fit": "expected"
+   },
+   {
+    "text": "Fix everything silently",
+    "outcome": "They may not know you saw it.",
+    "decode": "Silence works, but a thank-you builds trust.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Thank first, ask for examples second.",
+  "other_side": "They are rarely attacking you. They want the work fixed.",
+  "expected_why": "People expect openness to feedback.",
+  "try": "“Thanks for catching that. I’ll fix it by tomorrow.”"
+ },
+ {
+  "id": "x11",
+  "category": "Work & school",
+  "situation": "You have been stuck on a task for an hour.",
+  "choices": [
+   {
+    "text": "Keep struggling alone",
+    "outcome": "You lose time and energy.",
+    "decode": "Asking early is expected, not weak.",
+    "fit": "risky"
+   },
+   {
+    "text": "Ask a teammate a specific question",
+    "outcome": "They usually help within a minute.",
+    "decode": "A specific question makes help quick.",
+    "fit": "expected"
+   },
+   {
+    "text": "Search online for longer",
+    "outcome": "It might work, but it eats time.",
+    "decode": "A good first step, but set a time limit.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Set a timer. If you are still stuck after 15 to 20 minutes, ask.",
+  "other_side": "Many people like being asked. It makes them feel useful.",
+  "expected_why": "Teams expect you to ask before you burn out.",
+  "try": "“I’m stuck on X. I tried A and B. What would you try?”"
+ },
+ {
+  "id": "x12",
+  "category": "Work & school",
+  "situation": "Coworkers invite you to lunch, but you need quiet to recharge.",
+  "choices": [
+   {
+    "text": "Say yes and mask the whole time",
+    "outcome": "You may end the day drained.",
+    "decode": "Saying yes costs energy. That’s allowed, but know the cost.",
+    "fit": "fine"
+   },
+   {
+    "text": "Say “Can’t today. Thursday?”",
+    "outcome": "They usually say “Sure!”",
+    "decode": "A no plus an offer keeps the door open.",
+    "fit": "expected"
+   },
+   {
+    "text": "Ignore the invite",
+    "outcome": "They may think you dislike them.",
+    "decode": "No reply is easy to misread.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "A kind “not today” with a new offer is a full answer.",
+  "other_side": "They can’t tell you need quiet unless you say so.",
+  "expected_why": "People expect a reply, even a no.",
+  "try": "“I need a quiet lunch today. Next time I’d love to join.”"
+ },
+ {
+  "id": "x13",
+  "category": "Work & school",
+  "situation": "Before a meeting, people chat. You are not sure what to say.",
+  "choices": [
+   {
+    "text": "Stay on your phone",
+    "outcome": "Nobody minds, but you miss an easy connection.",
+    "decode": "It’s safe, though it keeps distance.",
+    "fit": "fine"
+   },
+   {
+    "text": "Ask “How was your weekend?”",
+    "outcome": "They answer and the chat flows.",
+    "decode": "Open questions give them the lead.",
+    "fit": "expected"
+   },
+   {
+    "text": "Start talking about the agenda",
+    "outcome": "They reply, but it feels abrupt.",
+    "decode": "Work talk is fine, but light chat usually comes first.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Light chat before the topic is part of the meeting.",
+  "other_side": "They’re warming up. It’s not a test.",
+  "expected_why": "People expect a little warm-up.",
+  "try": "“How’s your week going?” then pick one detail to ask about."
+ },
+ {
+  "id": "x14",
+  "category": "Work & school",
+  "situation": "Noise at your desk makes it hard to focus.",
+  "choices": [
+   {
+    "text": "Say nothing and suffer",
+    "outcome": "Your focus and mood suffer.",
+    "decode": "Needs that are not shared can’t be met.",
+    "fit": "fine"
+   },
+   {
+    "text": "Ask your manager about headphones or a quieter spot",
+    "outcome": "Most will say yes.",
+    "decode": "A clear, work-focused request is the easiest to approve.",
+    "fit": "expected"
+   },
+   {
+    "text": "Complain to coworkers",
+    "outcome": "It may create tension.",
+    "decode": "Venting helps feelings but doesn’t fix the problem.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Frame it as what helps you do the job well.",
+  "other_side": "They may not know the noise affects you.",
+  "expected_why": "Employers expect requests to come to them.",
+  "try": "“I focus best with less noise. Could I use headphones or a quieter desk?”"
+ },
+ {
+  "id": "x15",
+  "category": "Work & school",
+  "situation": "A teammate has not done their part of the group project.",
+  "choices": [
+   {
+    "text": "Do their part silently",
+    "outcome": "You get tired and resentful.",
+    "decode": "Covering up hides the problem.",
+    "fit": "fine"
+   },
+   {
+    "text": "Message them: “Can you finish X by Friday? We need it.”",
+    "outcome": "They usually reply or apologize.",
+    "decode": "A clear ask plus a date is fair and direct.",
+    "fit": "expected"
+   },
+   {
+    "text": "Tell the teacher first",
+    "outcome": "Teammates may feel betrayed.",
+    "decode": "Talk to them first. Escalate if nothing changes.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Ask directly first. Escalate second.",
+  "other_side": "They may be stuck, busy, or unsure what to do.",
+  "expected_why": "People expect a direct, friendly nudge first.",
+  "try": "“Hey, how’s your part going? Need help with anything?”"
+ },
+ {
+  "id": "x16",
+  "category": "Work & school",
+  "situation": "You realize you will miss a deadline.",
+  "choices": [
+   {
+    "text": "Hide it and hope",
+    "outcome": "It usually gets worse.",
+    "decode": "Surprises feel worse than warnings.",
+    "fit": "risky"
+   },
+   {
+    "text": "Tell your manager early with a new date",
+    "outcome": "They can plan around it.",
+    "decode": "Early honesty protects trust.",
+    "fit": "expected"
+   },
+   {
+    "text": "Tell them on the deadline day",
+    "outcome": "It helps a bit, but late.",
+    "decode": "Earlier is better.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Bad news early is easier than bad news late.",
+  "other_side": "They care more about the plan than the delay.",
+  "expected_why": "Managers expect early warning.",
+  "try": "“I’ll miss Friday. I can have it by Tuesday. Is that okay?”"
+ },
+ {
+  "id": "x17",
+  "category": "Work & school",
+  "situation": "Your manager asks: “Any plans for the weekend?”",
+  "choices": [
+   {
+    "text": "Say one true thing and ask back",
+    "outcome": "They smile and share one thing too.",
+    "decode": "Short answer plus a return question is the standard shape.",
+    "fit": "expected"
+   },
+   {
+    "text": "Say “Nothing” and stop",
+    "outcome": "It ends the chat.",
+    "decode": "True, but a small addition keeps it warm.",
+    "fit": "fine"
+   },
+   {
+    "text": "Describe the whole weekend hour by hour",
+    "outcome": "They may lose interest.",
+    "decode": "Small talk wants a sentence, not a schedule.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Answer in one or two sentences, then ask back.",
+  "other_side": "They are being friendly, not collecting data.",
+  "expected_why": "People expect balanced turns.",
+  "try": "“Probably hiking and laundry. You?”"
+ },
+ {
+  "id": "x18",
+  "category": "Work & school",
+  "situation": "Your boss says: “Great job on that!”",
+  "choices": [
+   {
+    "text": "Say “Thanks, glad it helped.”",
+    "outcome": "They smile.",
+    "decode": "A short thanks accepts the praise.",
+    "fit": "expected"
+   },
+   {
+    "text": "Say “It was nothing, just luck”",
+    "outcome": "They may feel brushed off.",
+    "decode": "Downplaying hides your effort.",
+    "fit": "fine"
+   },
+   {
+    "text": "Point out the mistakes you made",
+    "outcome": "They may feel awkward.",
+    "decode": "Honesty is good, but timing matters.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Accept praise first. Mention details later if needed.",
+  "other_side": "Praise is how they show respect.",
+  "expected_why": "People expect a graceful thank-you.",
+  "try": "“Thanks, I worked hard on that part.”"
+ },
+ {
+  "id": "x19",
+  "category": "Friends",
+  "situation": "You want to become friends with someone from class.",
+  "choices": [
+   {
+    "text": "Invite them to one small, specific thing",
+    "outcome": "They often say yes or suggest another day.",
+    "decode": "Small plans feel safe and easy to answer.",
+    "fit": "expected"
+   },
+   {
+    "text": "Wait for them to reach out",
+    "outcome": "It may take a long time.",
+    "decode": "Many people wait, so nothing starts.",
+    "fit": "fine"
+   },
+   {
+    "text": "Message them every day",
+    "outcome": "They may feel overwhelmed.",
+    "decode": "Frequent messages can feel like pressure early on.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Friendship grows from small, repeated, low-pressure plans.",
+  "other_side": "They may be shy too, and waiting for you.",
+  "expected_why": "People expect a clear, small invitation.",
+  "try": "“Want to grab coffee after class on Thursday?”"
+ },
+ {
+  "id": "x20",
+  "category": "Friends",
+  "situation": "A friend takes two days to reply to your message.",
+  "choices": [
+   {
+    "text": "Send a follow-up every hour",
+    "outcome": "It feels like pressure.",
+    "decode": "Repeated messages can push people away.",
+    "fit": "risky"
+   },
+   {
+    "text": "Wait, then send one light message",
+    "outcome": "Usually they reply with a reason.",
+    "decode": "A single friendly nudge is enough.",
+    "fit": "expected"
+   },
+   {
+    "text": "Wait quietly and send nothing",
+    "outcome": "Fine, but you may worry for days.",
+    "decode": "A short message often clears the worry fast.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Slow replies usually mean busy, not bored.",
+  "other_side": "They may have forgotten to reply, not meant to ignore you.",
+  "expected_why": "People expect one gentle nudge, not many.",
+  "try": "“Hey! No rush. Still up for the weekend?”"
+ },
+ {
+  "id": "x21",
+  "category": "Friends",
+  "situation": "You are invited to a party, but you feel drained.",
+  "choices": [
+   {
+    "text": "Don’t answer",
+    "outcome": "They may think you’re upset.",
+    "decode": "No reply is easy to misread.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “Thanks for inviting me! Can’t make it. Coffee later?”",
+    "outcome": "They’re happy you answered.",
+    "decode": "A thank-you, a no, and an offer is warm and clear.",
+    "fit": "expected"
+   },
+   {
+    "text": "Say yes, then cancel last minute",
+    "outcome": "They feel let down.",
+    "decode": "Late cancels hurt more than an early no.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "A clear, early no is kinder than a late maybe.",
+  "other_side": "They want you there, but not if you’re miserable.",
+  "expected_why": "Hosts expect an answer.",
+  "try": "“I’m low on energy this week. Can I take a rain check?”"
+ },
+ {
+  "id": "x22",
+  "category": "Friends",
+  "situation": "A friend is having a rough day and starts venting.",
+  "choices": [
+   {
+    "text": "Ask “Do you want advice, or should I just listen?”",
+    "outcome": "They tell you, and feel cared for.",
+    "decode": "Asking removes the guessing.",
+    "fit": "expected"
+   },
+   {
+    "text": "Give advice right away",
+    "outcome": "Sometimes helpful, sometimes not.",
+    "decode": "Advice is kind, but it may not be what they need.",
+    "fit": "fine"
+   },
+   {
+    "text": "Change the subject",
+    "outcome": "They feel unheard.",
+    "decode": "It may be an attempt to cheer them up, but they need to be heard.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Ask what they need: advice or listening.",
+  "other_side": "They may be too upset to say what they need.",
+  "expected_why": "People expect to be heard first.",
+  "try": "“That sounds rough. Want to vent, or want ideas?”"
+ },
+ {
+  "id": "x23",
+  "category": "Friends",
+  "situation": "A friend says something you strongly disagree with.",
+  "choices": [
+   {
+    "text": "Correct them loudly",
+    "outcome": "The chat turns tense.",
+    "decode": "Being right matters less than being kind.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “I see it differently. Here’s why.”",
+    "outcome": "They listen, or agree to disagree.",
+    "decode": "Calm, specific disagreement keeps the friendship safe.",
+    "fit": "expected"
+   },
+   {
+    "text": "Say nothing and stew",
+    "outcome": "You feel bad later.",
+    "decode": "Silence is safe now and costly later.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "You can disagree and stay friends.",
+  "other_side": "They may not know how strongly you feel.",
+  "expected_why": "People expect disagreement to stay respectful.",
+  "try": "“I get your point. I think differently. Can I tell you why?”"
+ },
+ {
+  "id": "x24",
+  "category": "Friends",
+  "situation": "A friend told you a secret. Now someone else asks about it.",
+  "choices": [
+   {
+    "text": "Tell them, because honest is honest",
+    "outcome": "Your friend is hurt.",
+    "decode": "Honesty doesn’t mean sharing what isn’t yours.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “That’s not mine to share.”",
+    "outcome": "They accept it.",
+    "decode": "Protecting trust is respected.",
+    "fit": "expected"
+   },
+   {
+    "text": "Change the topic awkwardly",
+    "outcome": "They may get curious.",
+    "decode": "It can signal that something is up.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "A secret told to you is not yours to retell.",
+  "other_side": "Your friend trusted you. That matters more than curiosity.",
+  "expected_why": "People expect privacy.",
+  "try": "“You’d have to ask them. I’m keeping that private.”"
+ },
+ {
+  "id": "x25",
+  "category": "Friends",
+  "situation": "You said something that hurt a friend.",
+  "choices": [
+   {
+    "text": "Explain why you weren’t wrong",
+    "outcome": "They feel unheard.",
+    "decode": "Explaining first can feel like excusing.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “I’m sorry I said that. I didn’t mean to hurt you.”",
+    "outcome": "They usually soften.",
+    "decode": "A clean apology comes before any explanation.",
+    "fit": "expected"
+   },
+   {
+    "text": "Pretend nothing happened",
+    "outcome": "The hurt stays.",
+    "decode": "Avoiding leaves the gap open.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Apologize first. Explain only if they ask.",
+  "other_side": "They want to know you care, not that you’re right.",
+  "expected_why": "People expect a sincere apology.",
+  "try": "“I’m sorry. Here’s what I’ll do differently.”"
+ },
+ {
+  "id": "x26",
+  "category": "Friends",
+  "situation": "Friends ask where you want to eat.",
+  "choices": [
+   {
+    "text": "Say “I don’t mind” every time",
+    "outcome": "They may feel they carry all the planning.",
+    "decode": "Always deferring can tire people out.",
+    "fit": "fine"
+   },
+   {
+    "text": "Offer one or two options",
+    "outcome": "They pick and everyone’s happy.",
+    "decode": "Two options make choosing easy.",
+    "fit": "expected"
+   },
+   {
+    "text": "Reject every suggestion",
+    "outcome": "The group gets frustrated.",
+    "decode": "Saying no without a yes blocks the plan.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Offer two options. It saves everyone effort.",
+  "other_side": "They want to include you, not test you.",
+  "expected_why": "Groups expect everyone to help decide.",
+  "try": "“Tacos or ramen. I’m happy with either.”"
+ },
+ {
+  "id": "x27",
+  "category": "Dating",
+  "situation": "You like someone from class.",
+  "choices": [
+   {
+    "text": "Ask clearly: “Want to get coffee Saturday?”",
+    "outcome": "They say yes, no, or suggest another day.",
+    "decode": "A clear, low-pressure ask is easy to answer.",
+    "fit": "expected"
+   },
+   {
+    "text": "Hint and hope they notice",
+    "outcome": "Hints are easy to miss.",
+    "decode": "Many people can’t read hints, neurotypical or not.",
+    "fit": "fine"
+   },
+   {
+    "text": "Show up where they live",
+    "outcome": "It feels unsafe to them.",
+    "decode": "Never surprise someone at their home.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Clear, small, public invitations are best.",
+  "other_side": "A hint can feel like nothing happened.",
+  "expected_why": "People expect direct asks in a safe setting.",
+  "try": "“I’d like to take you for coffee. Are you free Saturday?”"
+ },
+ {
+  "id": "x28",
+  "category": "Dating",
+  "situation": "You ask someone out and they say: “I’m not feeling it.”",
+  "choices": [
+   {
+    "text": "Argue until they change their mind",
+    "outcome": "They feel pressured.",
+    "decode": "No means no. Pushing is unsafe.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “Okay, thanks for telling me.”",
+    "outcome": "They feel respected.",
+    "decode": "Accepting a no kindly is the expected move.",
+    "fit": "expected"
+   },
+   {
+    "text": "Stop replying to everyone for a while",
+    "outcome": "You protect yourself, but friends worry.",
+    "decode": "Taking space is okay. Let people know you’re fine.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Accept the no, thank them, take space.",
+  "other_side": "They are not rejecting you as a person.",
+  "expected_why": "People expect respect for their answer.",
+  "try": "“Okay, thanks for being honest. Take care.”"
+ },
+ {
+  "id": "x29",
+  "category": "Dating",
+  "situation": "On a date, you would like to hold their hand.",
+  "choices": [
+   {
+    "text": "Just do it",
+    "outcome": "They may freeze or pull away.",
+    "decode": "Always ask or watch for clear signs first.",
+    "fit": "risky"
+   },
+   {
+    "text": "Ask: “Is it okay if I hold your hand?”",
+    "outcome": "They answer honestly.",
+    "decode": "Asking makes it safe for both.",
+    "fit": "expected"
+   },
+   {
+    "text": "Never try",
+    "outcome": "You stay safe but may miss chances.",
+    "decode": "Asking politely is allowed.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Ask first. A yes should be clear.",
+  "other_side": "They need to feel safe to say no.",
+  "expected_why": "People expect consent at every step.",
+  "try": "“Would you like to hold hands?”"
+ },
+ {
+  "id": "x30",
+  "category": "Dating",
+  "situation": "They reply warmly but never suggest plans.",
+  "choices": [
+   {
+    "text": "Ask: “Would you like to meet this week?”",
+    "outcome": "You get a clear answer.",
+    "decode": "A direct ask replaces guessing.",
+    "fit": "expected"
+   },
+   {
+    "text": "Overanalyze every message",
+    "outcome": "You feel anxious.",
+    "decode": "Guessing rarely gives answers.",
+    "fit": "risky"
+   },
+   {
+    "text": "Wait forever",
+    "outcome": "Time passes.",
+    "decode": "Waiting works only if you truly want to wait.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "A kind, direct question beats a long guess.",
+  "other_side": "They may be shy or unsure.",
+  "expected_why": "People expect to be asked.",
+  "try": "“I enjoy talking to you. Want to meet up?”"
+ },
+ {
+  "id": "x31",
+  "category": "Dating",
+  "situation": "On a date, the conversation goes quiet.",
+  "choices": [
+   {
+    "text": "Panic and fill the quiet with an info-dump",
+    "outcome": "They may feel overwhelmed.",
+    "decode": "Silence is normal. Don’t rush to fill it.",
+    "fit": "fine"
+   },
+   {
+    "text": "Ask an open question about their interests",
+    "outcome": "They light up and share.",
+    "decode": "Open questions restart the chat.",
+    "fit": "expected"
+   },
+   {
+    "text": "Check your phone",
+    "outcome": "They may feel ignored.",
+    "decode": "Phones on dates can feel rude.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Short silences are normal. Ask a question.",
+  "other_side": "They may be thinking, or enjoying the quiet.",
+  "expected_why": "People expect gentle curiosity.",
+  "try": "“What’s something you’ve been enjoying lately?”"
+ },
+ {
+  "id": "x32",
+  "category": "Dating",
+  "situation": "Your date suggests a place you don’t want to go.",
+  "choices": [
+   {
+    "text": "Go anyway",
+    "outcome": "You feel uncomfortable.",
+    "decode": "Your comfort matters.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “I’d rather not. Can we do this instead?”",
+    "outcome": "They usually agree.",
+    "decode": "A kind no plus an alternative works best.",
+    "fit": "expected"
+   },
+   {
+    "text": "Say nothing and leave",
+    "outcome": "They’re confused.",
+    "decode": "Leaving without a word may cause worry.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "You can say no and still be kind.",
+  "other_side": "They want you to feel comfortable.",
+  "expected_why": "People expect honest boundaries.",
+  "try": "“That’s not for me. How about a walk instead?”"
+ },
+ {
+  "id": "x33",
+  "category": "Family",
+  "situation": "Your roommate leaves dishes in the sink again.",
+  "choices": [
+   {
+    "text": "Leave a passive note",
+    "outcome": "They may not understand.",
+    "decode": "Hints and notes can feel like blame.",
+    "fit": "fine"
+   },
+   {
+    "text": "Ask: “Can we make a dish schedule?”",
+    "outcome": "They usually agree.",
+    "decode": "A shared system fixes the cause.",
+    "fit": "expected"
+   },
+   {
+    "text": "Stay silent and resent",
+    "outcome": "Your mood suffers.",
+    "decode": "Resentment grows when unsaid.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Fix the system, not the person.",
+  "other_side": "They may not notice the mess.",
+  "expected_why": "People expect a direct, friendly request.",
+  "try": "“Can we split dishes by day?”"
+ },
+ {
+  "id": "x34",
+  "category": "Family",
+  "situation": "A relative asks prying questions about your life at dinner.",
+  "choices": [
+   {
+    "text": "Answer briefly and redirect",
+    "outcome": "They usually move on.",
+    "decode": "A short answer ends the topic politely.",
+    "fit": "expected"
+   },
+   {
+    "text": "Argue with them",
+    "outcome": "The table gets tense.",
+    "decode": "Arguments rarely help at family meals.",
+    "fit": "risky"
+   },
+   {
+    "text": "Leave the table",
+    "outcome": "They may feel hurt.",
+    "decode": "Leaving is okay if overwhelmed, but say so.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Short answer, change of subject.",
+  "other_side": "They are curious or show care in a clumsy way.",
+  "expected_why": "People expect politeness, not full disclosure.",
+  "try": "“Things are fine. How’s your garden?”"
+ },
+ {
+  "id": "x35",
+  "category": "Family",
+  "situation": "A family gathering becomes loud and overwhelming.",
+  "choices": [
+   {
+    "text": "Stay and shut down",
+    "outcome": "You feel awful later.",
+    "decode": "Pushing through can lead to meltdown.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “I need a ten-minute break” and go somewhere quiet",
+    "outcome": "They understand, mostly.",
+    "decode": "A planned break keeps you in the event.",
+    "fit": "expected"
+   },
+   {
+    "text": "Leave without saying anything",
+    "outcome": "They worry.",
+    "decode": "A quick sentence prevents worry.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Take breaks early, not late.",
+  "other_side": "They may not know what’s hard for you.",
+  "expected_why": "Family expects you to say where you’re going.",
+  "try": "“I’m stepping out for a few minutes. Back soon.”"
+ },
+ {
+  "id": "x36",
+  "category": "Family",
+  "situation": "A relative wants a hug, but you dislike hugs.",
+  "choices": [
+   {
+    "text": "Tolerate it",
+    "outcome": "You feel uncomfortable.",
+    "decode": "You can say what you prefer.",
+    "fit": "fine"
+   },
+   {
+    "text": "Say “I’m not a hugger, but can I give you a wave?”",
+    "outcome": "They usually smile.",
+    "decode": "A kind alternative saves their feelings.",
+    "fit": "expected"
+   },
+   {
+    "text": "Push them away",
+    "outcome": "They feel rejected.",
+    "decode": "Words first, then movement.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Offer an alternative: wave, fist bump, handshake.",
+  "other_side": "They are showing love the way they know.",
+  "expected_why": "People expect warmth in some form.",
+  "try": "“Hugs are hard for me. High five?”"
+ },
+ {
+  "id": "x37",
+  "category": "Online",
+  "situation": "Your group chat has 200 new messages.",
+  "choices": [
+   {
+    "text": "Read every message and answer all",
+    "outcome": "It takes hours.",
+    "decode": "You don’t have to catch up on everything.",
+    "fit": "fine"
+   },
+   {
+    "text": "Skim, then reply to messages about you",
+    "outcome": "You stay in the loop.",
+    "decode": "Selective reading is normal.",
+    "fit": "expected"
+   },
+   {
+    "text": "Leave the chat without a word",
+    "outcome": "Friends may worry.",
+    "decode": "Mute instead of leaving.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "You can skim. Reply to what mentions you.",
+  "other_side": "They don’t expect you to read everything.",
+  "expected_why": "Groups expect a quick reply when tagged.",
+  "try": "mute the chat and check it once a day."
+ },
+ {
+  "id": "x38",
+  "category": "Online",
+  "situation": "A stranger online asks for your address and school.",
+  "choices": [
+   {
+    "text": "Share it to be polite",
+    "outcome": "You could be unsafe.",
+    "decode": "Never share private details with strangers.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say no, then block and report",
+    "outcome": "You stay safe.",
+    "decode": "A firm stop is correct and expected.",
+    "fit": "expected"
+   },
+   {
+    "text": "Argue with them",
+    "outcome": "It keeps them engaged.",
+    "decode": "Don’t debate. Just stop.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Never share your address, school, or photos with strangers.",
+  "other_side": "A safe person won’t pressure you.",
+  "expected_why": "Safety rules are not rude.",
+  "try": "say “No”, block, and tell a trusted adult."
+ },
+ {
+  "id": "x39",
+  "category": "Online",
+  "situation": "A friend texts: “We need to talk.”",
+  "choices": [
+   {
+    "text": "Panic and ask over and over what it is",
+    "outcome": "You feel worse.",
+    "decode": "Short texts like this are often neutral.",
+    "fit": "risky"
+   },
+   {
+    "text": "Reply “Sure, is now OK or later today?”",
+    "outcome": "You get a plan and calm down.",
+    "decode": "Asking for timing reduces the unknown.",
+    "fit": "expected"
+   },
+   {
+    "text": "Ignore it",
+    "outcome": "They worry.",
+    "decode": "Avoiding adds stress.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Ask when and how. Don’t guess what.",
+  "other_side": "They often mean something small.",
+  "expected_why": "People expect a calm reply.",
+  "try": "“Sure. Call or text, and when?”"
+ },
+ {
+  "id": "x40",
+  "category": "Online",
+  "situation": "You send a joke by text. Your friend replies: “?”",
+  "choices": [
+   {
+    "text": "Double down on the joke",
+    "outcome": "It may sound worse.",
+    "decode": "Jokes lose tone in text.",
+    "fit": "risky"
+   },
+   {
+    "text": "Say “Just joking, not mean!” and clarify",
+    "outcome": "They relax.",
+    "decode": "Clearing it up quickly fixes it.",
+    "fit": "expected"
+   },
+   {
+    "text": "Delete the message",
+    "outcome": "They already saw it.",
+    "decode": "Deleting can look odd.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Text hides tone. Add a smiley or clarify fast.",
+  "other_side": "They couldn’t hear your voice.",
+  "expected_why": "People expect quick clarity.",
+  "try": "“Joking! Didn’t mean it harshly 🙂”"
+ },
+ {
+  "id": "x41",
+  "category": "Online",
+  "situation": "A friend sends a long voice message and you find voice notes hard.",
+  "choices": [
+   {
+    "text": "Ignore it",
+    "outcome": "They feel unheard.",
+    "decode": "Silence can look like rejection.",
+    "fit": "risky"
+   },
+   {
+    "text": "Reply by text: “Thanks! I’ll answer by text if that’s OK”",
+    "outcome": "They usually say sure.",
+    "decode": "Stating your preference kindly is welcome.",
+    "fit": "expected"
+   },
+   {
+    "text": "Force yourself to reply by voice",
+    "outcome": "It costs you energy.",
+    "decode": "You may choose the format that works for you.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Tell friends which format works for you.",
+  "other_side": "They may not know voice notes are hard.",
+  "expected_why": "Friends expect a reply in some form.",
+  "try": "“Got it! Can we do text for this?”"
+ },
+ {
+  "id": "x42",
+  "category": "Online",
+  "situation": "An online friend wants to meet in person.",
+  "choices": [
+   {
+    "text": "Meet at their home, alone",
+    "outcome": "It could be unsafe.",
+    "decode": "Always choose public places first.",
+    "fit": "risky"
+   },
+   {
+    "text": "Meet in a public place and tell someone your plan",
+    "outcome": "You stay safe.",
+    "decode": "A public place plus a check-in is the standard safe plan.",
+    "fit": "expected"
+   },
+   {
+    "text": "Never reply again",
+    "outcome": "You may lose a good friend.",
+    "decode": "Safety first, but you can say a kind no.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Meet in public, tell someone, and keep your own way home.",
+  "other_side": "A good friend will respect your safety plan.",
+  "expected_why": "Safe plans are normal and expected.",
+  "try": "“Let’s meet at the café. I’ll bring a friend.”"
+ },
+ {
+  "id": "x43",
+  "category": "Out & about",
+  "situation": "A cashier asks: “Anything else?”",
+  "choices": [
+   {
+    "text": "Say “That’s all, thanks.”",
+    "outcome": "They ring you up.",
+    "decode": "Short and polite.",
+    "fit": "expected"
+   },
+   {
+    "text": "Stay silent",
+    "outcome": "They may repeat.",
+    "decode": "Words help.",
+    "fit": "fine"
+   },
+   {
+    "text": "Start a long story",
+    "outcome": "The queue grows.",
+    "decode": "Keep it brief in lines.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Short and polite works at counters.",
+  "other_side": "They have a line of people.",
+  "expected_why": "People expect quick, clear replies.",
+  "try": "“That’s all, thank you.”"
+ },
+ {
+  "id": "x44",
+  "category": "Out & about",
+  "situation": "You need to call a clinic to book an appointment.",
+  "choices": [
+   {
+    "text": "Avoid it for weeks",
+    "outcome": "Your problem grows.",
+    "decode": "Avoidance makes it harder.",
+    "fit": "risky"
+   },
+   {
+    "text": "Write a short script, then call",
+    "outcome": "The call goes smoothly.",
+    "decode": "A script lowers the load.",
+    "fit": "expected"
+   },
+   {
+    "text": "Only email",
+    "outcome": "Works if they accept email.",
+    "decode": "Check their website first.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "A script makes calls easier.",
+  "other_side": "They get these calls all day.",
+  "expected_why": "People expect a clear reason and a time.",
+  "try": "“Hi, I’d like to book an appointment. Do you have openings Tuesday?”"
+ },
+ {
+  "id": "x45",
+  "category": "Out & about",
+  "situation": "You can’t find something in a store.",
+  "choices": [
+   {
+    "text": "Walk around for half an hour",
+    "outcome": "You get tired.",
+    "decode": "Staff are there to help.",
+    "fit": "fine"
+   },
+   {
+    "text": "Ask staff: “Where can I find X?”",
+    "outcome": "They point you there.",
+    "decode": "Asking is normal.",
+    "fit": "expected"
+   },
+   {
+    "text": "Leave without buying",
+    "outcome": "You miss it.",
+    "decode": "Asking is quicker.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Asking staff is their job.",
+  "other_side": "They like helping.",
+  "expected_why": "People expect you to ask.",
+  "try": "“Excuse me, where can I find X?”"
+ },
+ {
+  "id": "x46",
+  "category": "Out & about",
+  "situation": "Someone stands very close to you in a queue.",
+  "choices": [
+   {
+    "text": "Silently stress",
+    "outcome": "You feel bad.",
+    "decode": "Say something or move.",
+    "fit": "fine"
+   },
+   {
+    "text": "Step aside, or say “Could you give me a bit of space?”",
+    "outcome": "They step back.",
+    "decode": "A calm request is fine.",
+    "fit": "expected"
+   },
+   {
+    "text": "Yell at them",
+    "outcome": "It escalates.",
+    "decode": "Calm words first.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Move first, then ask politely if needed.",
+  "other_side": "They may not realize.",
+  "expected_why": "People expect gentle requests.",
+  "try": "“Could you step back a little, please?”"
+ },
+ {
+  "id": "x47",
+  "category": "Your needs",
+  "situation": "You are deciding whether to tell a coworker you are AuDHD.",
+  "choices": [
+   {
+    "text": "Tell everyone at once",
+    "outcome": "You can’t take it back.",
+    "decode": "It’s your choice, but start small.",
+    "fit": "fine"
+   },
+   {
+    "text": "Share only what helps, with people you trust",
+    "outcome": "You get support and keep control.",
+    "decode": "You decide what to share.",
+    "fit": "expected"
+   },
+   {
+    "text": "Never tell anyone, whatever happens",
+    "outcome": "You may go without support.",
+    "decode": "Privacy is valid. Support helps too.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "You decide who knows, and how much.",
+  "other_side": "Most people want to help, but may not know how.",
+  "expected_why": "People expect you to ask for what you need.",
+  "try": "“I work best with written instructions. Could you email them?”"
+ },
+ {
+  "id": "x48",
+  "category": "Your needs",
+  "situation": "You feel overwhelmed in a busy store.",
+  "choices": [
+   {
+    "text": "Push through",
+    "outcome": "You may melt down.",
+    "decode": "Early exits prevent meltdown.",
+    "fit": "risky"
+   },
+   {
+    "text": "Step outside, use headphones, return when ready",
+    "outcome": "You recover quickly.",
+    "decode": "Short breaks keep you in control.",
+    "fit": "expected"
+   },
+   {
+    "text": "Blame yourself",
+    "outcome": "You feel worse.",
+    "decode": "Overwhelm is a signal, not a failure.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Leave early. It’s a skill, not a defeat.",
+  "other_side": "People may not see your overload.",
+  "expected_why": "Everyone expects you to look after yourself.",
+  "try": "keep headphones and a quick exit plan."
+ },
+ {
+  "id": "x49",
+  "category": "Your needs",
+  "situation": "You are unsure about a social rule.",
+  "choices": [
+   {
+    "text": "Guess",
+    "outcome": "It may or may not work.",
+    "decode": "Guessing has mixed results.",
+    "fit": "fine"
+   },
+   {
+    "text": "Ask a trusted friend: “Is it normal to…?”",
+    "outcome": "They give a straight answer.",
+    "decode": "Trusted friends are great translators.",
+    "fit": "expected"
+   },
+   {
+    "text": "Copy exactly what others do",
+    "outcome": "It can backfire.",
+    "decode": "Copying without understanding gets tiring.",
+    "fit": "fine"
+   }
+  ],
+  "unwritten_rule": "Find a trusted person to ask.",
+  "other_side": "They are usually glad you asked.",
+  "expected_why": "People expect you to learn by asking.",
+  "try": "“Quick question: is it normal to…?”"
+ },
+ {
+  "id": "x50",
+  "category": "Your needs",
+  "situation": "After a social event, you feel exhausted.",
+  "choices": [
+   {
+    "text": "Schedule another event tomorrow",
+    "outcome": "You burn out.",
+    "decode": "Recovery needs time.",
+    "fit": "risky"
+   },
+   {
+    "text": "Plan quiet recharge time after events",
+    "outcome": "You feel better.",
+    "decode": "Planned rest keeps you steady.",
+    "fit": "expected"
+   },
+   {
+    "text": "Blame yourself",
+    "outcome": "You feel worse.",
+    "decode": "Social energy is real. You’re not lazy.",
+    "fit": "risky"
+   }
+  ],
+  "unwritten_rule": "Plan rest after social time, like a recharge.",
+  "other_side": "Others may seem fine but also need rest.",
+  "expected_why": "People expect you to look after yourself.",
+  "try": "book a quiet hour after each big event."
  }
 ]
