@@ -5,37 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Neurotypical Social Game</title>
 <meta name="description" content="Unwritten social rules, translated for AuDHD brains. Translation, not fixing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="bar">
-  <button id="smaller" aria-label="Smaller text">A−</button>
-  <button id="bigger" aria-label="Larger text">A+</button>
-  <button id="theme" aria-label="Switch light or dark mode">◐</button>
-</div>
+<header class="top">
+  <span class="brand">Neurotypical Social Game</span>
+  <div class="tools">
+    <button id="smaller" aria-label="Smaller text">A−</button>
+    <button id="bigger" aria-label="Larger text">A+</button>
+    <button id="theme">Dark</button>
+  </div>
+</header>
 <main>
   <section id="home">
-    <h1>The Neurotypical Social Game</h1>
-    <p class="lead">The unwritten rules, translated for AuDHD brains.</p>
-    <p>No score. No timer. No wrong answers. Just a look at how a moment tends to go, and why.</p>
-    <p class="note">Misunderstandings go both ways. This is translation, not fixing, and you never have to mask.</p>
+    <h1>The unwritten rules, translated.</h1>
+    <p class="lead">A social game for AuDHD brains. Pick what you would do, then see how it tends to go, and why.</p>
+    <div class="demo" aria-label="Example of a translation">
+      <p class="bubble them">We should hang out sometime!</p>
+      <p class="bubble means">Usually a friendly goodbye, not a plan.</p>
+    </div>
+    <p class="note">No score, no timer, no wrong answers. Misunderstandings go both ways, so this is translation, not fixing. You never have to mask.</p>
     <button class="primary" id="start">Start playing</button>
   </section>
   <section id="play" hidden>
-    <p id="count" class="tag"></p>
-    <h2 id="situation"></h2>
-    <div id="choices" role="group" aria-label="Your options"></div>
+    <div class="meter" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100"><i id="fill"></i></div>
+    <p class="meta"><span id="cat"></span><span id="pos"></span></p>
+    <p class="bubble them" id="situation"></p>
+    <div id="pick">
+      <p class="hint">What would you do?</p>
+      <div id="choices"></div>
+    </div>
     <div id="result" aria-live="polite" hidden>
-      <div class="card"><h3>What might happen</h3><p id="outcome"></p></div>
-      <div class="card"><h3>Why</h3><p id="decode"></p></div>
-      <div class="card rule"><h3>The unwritten rule</h3><p id="rule"></p></div>
-      <div class="card"><h3>The other side</h3><p id="other"></p></div>
+      <p class="bubble me" id="reply"></p>
+      <div class="row"><h3>What might happen</h3><p id="outcome"></p></div>
+      <div class="row"><h3>Why</h3><p id="decode"></p></div>
+      <div class="rule"><h3>The unwritten rule</h3><p id="rule"></p></div>
+      <div class="row quiet"><h3>The other side</h3><p id="other"></p></div>
       <button class="primary" id="next">Next</button>
     </div>
   </section>
   <section id="end" hidden>
-    <h2>That’s all for now</h2>
-    <p>You can’t get these wrong. Social rules are guesses people make about each other.</p>
+    <h2>That is all for now.</h2>
+    <p class="lead">You cannot get these wrong. Social rules are guesses people make about each other, and you just practiced reading a few.</p>
     <button class="primary" id="again">Play again</button>
   </section>
 </main>
